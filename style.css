@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+body{
+    margin:0;
+    font-family:'Plus Jakarta Sans', sans-serif;
+    background-color: black;
+}
+nav{
+    margin-top:.5rem;
+    height:2rem;
+    padding: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content:space-between;
+    font-size: 1.25rem;
+}
+#logo{
+    height:6rem;
+}
+.pages{
+    display: flex;
+    gap: 2rem;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+button{
+    padding: .75rem;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    background-color: #1a1a1a;
+    font-size: 1rem;
+}
+h1{
+    color: white;
+    font-size: 8rem;
+}
+.heading{
+    display: flex;
+    align-items: center;
+    justify-content:center;
+    margin-top:-3rem;
+}
+.cate{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:1rem;
+    color: white;
+    margin-top: -5rem;
+    padding: 1rem;
+}
+
+#tech, #saas, #marketing{
+    background-color: #1a1a1a;
+    padding:.75rem;
+    border: none;
+    border-radius: 20px;
+    font-size: 1.15rem;
+}
+#all{
+    width: 3.5rem;
+    padding:.75rem;
+    border: none;
+    border-radius: 20px;
+    font-size: 1.15rem;
+    background-color: #FF4D00;
+}
+#all:active, #tech:active, #saas:active, #marketing:active{
+    background-color: #FF4D00;
+}
+
+.cards{
+    display: flex;
+    align-items: center;
+    justify-content:center;
+    color: white;
+    gap: 10px;
+    margin-bottom: 2rem;
+}
+.card{
+    height: max-content;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border: none;
+    background-color: #121212;
+    border-radius: 32px;
+}
+.card img{
+    width: 20rem;
+    border-radius: 24px;
+}
+.cards .market-tag, .saas-tag, .tech-tag, h3, .date{
+    margin-left: 1.5rem;
+}
+
+.date{
+    color: #A1A1A1;
+    padding-bottom: 1rem;
+}
+
+.tech-tag, .saas-tag, .market-tag{
+    width: 3rem;
+    margin-top: 5px;
+    margin-bottom: -20px;
+    padding:.5rem;
+    border-radius: 24px;
+    text-align: center;
+    background-color: rgba(255, 77, 0, 0.15);
+    color: #FF4D00;
+}
+.market-tag{
+    width:5rem;
+}
